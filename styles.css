@@ -26,3 +26,6 @@
 .form-intro p{margin:8px 0 18px;color:var(--muted);font-size:13px;line-height:1.85;word-break:keep-all}
 .contact-details a{color:var(--brown);text-decoration:underline;text-underline-offset:3px}
 @media(max-width:820px){.form-intro p{margin-bottom:12px}}
+
+/* Keep the consultation CTA visibly separated from the detail rows. */
+.split-copy > .points + .btn{display:flex;width:max-content;margin-top:3mm}
