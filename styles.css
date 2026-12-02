@@ -32,3 +32,8 @@
 
 .brand-wordmark{display:block;font-family:'Bodoni Moda','Bodoni MT',Didot,Georgia,serif;font-size:48px;font-weight:400;line-height:1;letter-spacing:-.045em;text-transform:lowercase;white-space:nowrap}
 @media(max-width:540px){.brand-wordmark{font-size:41px}}
+
+/* Keep the logo and navigation vertically centered in one header row. */
+.header-inner>.brand-wordmark{height:100%;display:flex;align-items:center}
+.header-inner>.nav{height:100%;align-items:center}
+@media(max-width:540px){.header-inner>.brand-wordmark{height:54px}.header-inner>.nav{height:auto}}
