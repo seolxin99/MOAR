@@ -30,5 +30,5 @@
 /* Keep the consultation CTA visibly separated from the detail rows. */
 .split-copy > .points + .btn{display:flex;width:max-content;margin-top:3mm}
 
-.brand-wordmark{display:block;font-family:'Bodoni Moda','Bodoni MT',Didot,Georgia,serif;font-size:40px;font-weight:400;line-height:1;letter-spacing:-.045em;text-transform:lowercase;white-space:nowrap}
-@media(max-width:540px){.brand-wordmark{font-size:35px}}
+.brand-wordmark{display:block;font-family:'Bodoni Moda','Bodoni MT',Didot,Georgia,serif;font-size:48px;font-weight:400;line-height:1;letter-spacing:-.045em;text-transform:lowercase;white-space:nowrap}
+@media(max-width:540px){.brand-wordmark{font-size:41px}}
