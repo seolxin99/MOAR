@@ -39,6 +39,6 @@
 @media(max-width:540px){.header-inner>.brand-wordmark{height:54px}.header-inner>.nav{height:auto}}
 
 /* Optical alignment for the logo wordmark and navigation row. */
-.header-inner>.brand-wordmark{transform:translateY(-4px)}
+.header-inner>.brand-wordmark{transform:translateY(-6px)}
 .header-inner>.nav{transform:translateY(4px)}
-@media(max-width:540px){.header-inner>.brand-wordmark{transform:translateY(-2px)}.header-inner>.nav{transform:none}}
+@media(max-width:540px){.header-inner>.brand-wordmark{transform:translateY(-3px)}.header-inner>.nav{transform:none}}
